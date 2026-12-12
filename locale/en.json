@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Jetson Device",
+    "description": "Jetson device-runtime skill pack: 14 NVIDIA jetson-device-skills covering device diagnostics, memory audit, headless mode, LLM serving & benchmarking, package selection, and the full video codec workflow.",
+    "detail": "docs/plugin-detail.en.md"
+  }
+}

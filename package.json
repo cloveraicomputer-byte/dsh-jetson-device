@@ -1,0 +1,46 @@
+{
+	"name": "dsh-jetson-device",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Jetson device-runtime skill pack for DeepSeek Harness: 14 NVIDIA jetson-device-skills (live-device diagnostics, memory audit/headless, LLM serving & benchmarking, package selection, video codec setup/capability/recipe/pipeline/benchmark) exposed as first-class agent skills.",
+	"license": "Apache-2.0",
+	"type": "module",
+	"main": "index.js",
+	"icon": "./icon.svg",
+	"exports": {
+		".": "./index.js",
+		"./icon": "./icon.svg",
+		"./package.json": "./package.json",
+		"./locale/*.json": "./locale/*.json",
+		"./docs/*": "./docs/*"
+	},
+	"files": [
+		"index.js",
+		"cordis.patch.yml",
+		"icon.svg",
+		"locale",
+		"docs",
+		"skills",
+		"LICENSE",
+		"LICENSE.jetson-device-skills",
+		"README.md"
+	],
+	"keywords": [
+		"dsh",
+		"dsh-plugin",
+		"deepseek-harness",
+		"jetson",
+		"device",
+		"nvidia",
+		"skills"
+	],
+	"dsh": {
+		"bundle": {
+			"patch": "./cordis.patch.yml"
+		}
+	},
+	"engines": {
+		"node": ">=22",
+		"dsh": ">=0.2.2-rc.1"
+	}
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Jetson Device",
+    "description": "Jetson 设备运行时技能包：14 个 NVIDIA jetson-device-skills，涵盖设备诊断、内存审计、headless 模式、LLM 服务与基准测试、包选择、视频编解码全流程。",
+    "detail": "docs/plugin-detail.zh.md"
+  }
+}

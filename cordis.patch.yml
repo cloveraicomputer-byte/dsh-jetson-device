@@ -1,0 +1,6 @@
+# dsh-jetson-device bundle patch layer — inserts ONE loader entry for the skill
+# provider plugin. The provider scans the package's own skills/ directory and
+# registers every jetson-* SKILL.md with the host's skills service.
+- insert:
+    - id: jetson-device
+      name: 'dsh-jetson-device'
